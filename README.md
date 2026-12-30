@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [UCI ZIP](https://archive.ics.uci.edu/static/public/864/room%2Boccupancy%2Bestimation.zip)
+- [UCI data card and downloader](https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation)
+
+
+
 **Dataset:** [UCI Room Occupancy Estimation dataset, ID 864](https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation).
 
 1. Open the [UCI Room Occupancy Estimation dataset](https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation). Read the variables and collection setting.
