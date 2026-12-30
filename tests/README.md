@@ -1,7 +1,3 @@
-# Validation tests
+# Testing
 
-Implement or document checks with expected results, actual results and evidence paths:
-- Time split and feature availability documented; no leakage from future data or label-derived features.
-- Baseline and one model evaluated with same fixed test set; class coverage explicit.
-- At least five misclassifications investigated, or all if fewer exist.
-- No claim that dataset generalises to other buildings without validation.
+Execute T1–T5 defined in [acceptance criteria](../project/ACCEPTANCE_CRITERIA.md). Keep any synthetic logic fixtures explicitly labelled and separate from observed data. Record actual results in [test-results template](../docs/03-validation/test_results.csv), and include reproducible test code or independent checks as appropriate.

@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Produce a small model prediction demo using held-out sensor rows and recommendations for a human-monitored pilot.
+Decision: Decide if occupancy sensing merits a monitored pilot, retain majority baseline or revise, with classes and temporal conditions where errors remain.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/recommendation.md` — pilot/rework decision and generalisation limitations.

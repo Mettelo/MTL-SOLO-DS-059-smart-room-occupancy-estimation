@@ -1,53 +1,61 @@
-# Mettelo Final Submission — MTL-IND-DS-009
+# Mettelo Solo Project — Final Submission | MTL-SOLO-DS-009
 
-**Project:** Smart Room Occupancy Estimation
+Participant: [complete]
 
-**Participant:**
+Master specification URL: https://github.com/Mettelo/MTL-IND-DS-009-smart-room-occupancy-estimation (record reviewed commit; use current canonical URL if renamed.)
 
-**Repository URL:**
+Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 
-**Final tag:** `v1.0-mettelo-submission`
+Designated Mettelo reviewer access: [verify]
 
-## 1. Business problem and decision
-Predict the recorded number of occupants (or supported occupancy classes) using only available non-image environmental sensor readings, and evaluate errors on a held-out period.
+## 1. Commissioned decision
+Decide if occupancy sensing merits a monitored pilot, retain majority baseline or revise, with classes and temporal conditions where errors remain.
 
-Is a lightweight sensor model sufficiently reliable to warrant a monitored pilot, and what occupancy classes are hardest to distinguish?
+Actual scope and deviations: [complete]
 
-Your summary:
+## 2. Data/environment
+Exact source locator/version, licence/attribution, hash, data scope and actual row count, OS, dependencies, tested commands and actual paid-service spend: [complete]
 
-## 2. Data
-Source exact URL/version, original file(s), licence and attribution, scope/row count, grain and limitations (link manifest):
+## 3. Deliverable and acceptance evidence
+| Deliverable | Final-commit artefact/evidence | Actual result | Gate/status |
+|---|---|---|---|
+| D1 | [link] | [complete] | NOT RUN |
+| D2 | [link] | [complete] | NOT RUN |
+| D3 | [link] | [complete] | NOT RUN |
+| D4 | [link] | [complete] | NOT RUN |
+| D5 | [link] | [complete] | NOT RUN |
+| D6 | [link] | [complete] | NOT RUN |
 
-## 3. Method and implementation
-Briefly explain method, choices, baseline or independent check, setup/run instructions and link to code or artefact:
-
-## 4. Core deliverables
-- D1: Reproducible preprocessing, baseline and trained model notebook/code. — [evidence link]()
-- D2: Held-out evaluation charts, confusion matrix and limitations. — [evidence link]()
-- D3: One-page facilities pilot recommendation. — [evidence link]()
-
-## 5. Validation results
-| Mandatory evidence | Expected | Actual/result | Evidence path | Pass/fail |
+## 4. KPI outcomes
+| ID | Actual numerator/denominator or units | Value | Target status | Evidence |
 |---|---|---|---|---|
-| Time split and feature availability documented; no leakage from future data or label-derived features. | | | | |
-| Baseline and one model evaluated with same fixed test set; class coverage explicit. | | | | |
-| At least five misclassifications investigated, or all if fewer exist. | | | | |
-| No claim that dataset generalises to other buildings without validation. | | | | |
+| K1 — Macro-F1 | [complete] | [complete] | NOT RUN | [link] |
+| K2 — Accuracy | [complete] | [complete] | NOT RUN | [link] |
+| K3 — Count MAE | [complete] | [complete] | NOT RUN | [link] |
+| K4 — Per-class recall | [complete] | [complete] | NOT RUN | [link] |
 
-## 6. Business findings and next steps
-2–3 evidence-based findings; recommendation or review priorities; uncertainty:
+## 5. Test outcomes
+| Test | Actual observation | Pass/fail/blocked | Evidence and retest |
+|---|---|---|---|
+| T1 Time leakage | [complete] | NOT RUN | [link] |
+| T2 Feature check | [complete] | NOT RUN | [link] |
+| T3 Baseline | [complete] | NOT RUN | [link] |
+| T4 Metric check | [complete] | NOT RUN | [link] |
+| T5 Rerun | [complete] | NOT RUN | [link] |
 
-## 7. Limitations and reproducibility
-Hardware/software versions, runtime if relevant, instructions, source constraints, excluded work, failure modes:
+## 6. Decision and findings
+| Finding | Measured evidence | Implication / uncertainty |
+|---|---|---|
+| F1 | | |
+| F2 | | |
+| F3 | | |
 
-## 8. Individual contribution and assistance
-Link contribution record, explain independent work and any external/AI assistance:
+Two next actions: [complete]. Material risk or unanswered question: [complete]. Decision (ACCEPT / REWORK / BLOCKED; pilot status distinct): [complete].
 
-## Final QA
-- [ ] Source provenance, licence and attribution recorded.
-- [ ] All required deliverables linked and validated.
-- [ ] Core is reproducible without required paid services.
-- [ ] No unsupported claims or fabricated results.
-- [ ] No credentials or inappropriate raw files committed.
-- [ ] Designated Mettelo reviewer access verified.
-- [ ] Final version tagged and URL submitted.
+## 7. Reproducibility and contribution
+Actual tested run steps, clean rerun comparison, evidence link, assistance disclosure and contribution record: [complete].
+
+## 8. Reviewer rubric
+Score per dimension /100, gate outcomes AC1–AC6, critical defects and review decision: [complete by reviewer; self-review label if applicable].
+
+No completed tests/results from the challenge master. Unexecuted items remain NOT RUN/BLOCKED.

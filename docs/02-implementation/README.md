@@ -1,14 +1,7 @@
-# Implementation
+# Implementation and output contract
 
-## Your required work
-Use chronological train/validation/test split (e.g. 60/20/20); check class coverage; if gaps exist, report rather than shuffle adjacent rows. Establish majority/class-frequency baseline.
+`analysis/occupancy_model.ipynb` or scripts — preprocessing, majority baseline and trained classifier.
 
-Fit a lightweight classifier (e.g. logistic regression or random forest) and compare to baseline on validation; fit preprocessing only on training data.
+`evaluation/predictions.csv`: timestamp, split, actual_count, majority_prediction, model_prediction, correct, abs_count_error. `outputs/metrics.csv`: method, metric, value, numerator_if_applicable, denominator, units.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
-
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Record exact runnable commands or report refresh instructions, tested versions, inputs, method, output lineage and any deviations. All paths refer to the participant's delivery repository.

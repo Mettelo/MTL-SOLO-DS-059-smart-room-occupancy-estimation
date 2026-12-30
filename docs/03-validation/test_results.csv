@@ -1,0 +1,6 @@
+test_id,procedure,expected,actual,evidence_path,status,defect,retest_date
+"T1 Time leakage","Compare min/max times and overlaps between sets.","Strict chronological boundaries; no shared timestamp groups.","","","NOT RUN","",""
+"T2 Feature check","Inspect model input and fitted transformer provenance.","No target/target-derived or future observations; training-only fit.","","","NOT RUN","",""
+"T3 Baseline","Manually verify majority class calculated on train.","Matches baseline predictions across test.","","","NOT RUN","",""
+"T4 Metric check","Independently score 5 test predictions/aggregate confusion totals.","Correct absolute errors and counts; denominators match.","","","NOT RUN","",""
+"T5 Rerun","Reproduce predictions with frozen split, seed and dependency versions.","Identical rows/metrics or documented variation.","","","NOT RUN","",""
