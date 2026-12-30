@@ -1,0 +1,25 @@
+# Data Sources and Acquisition
+
+## Required dataset
+**UCI Room Occupancy Estimation dataset, ID 864**
+
+https://archive.ics.uci.edu/dataset/864/room+occupancy+estimation
+
+## Acquisition steps
+Download Occupancy_Estimation.csv using dataset Files tab or `ucimlrepo.fetch_ucirepo(id=864)`. Preserve date and time columns from original CSV; inspect actual feature and target names. Use recorded occupancy count, not derived proxy. Keep chronological order.
+
+1. Record publisher, exact selected dataset/file/version URL and date of access before processing.
+2. Preserve the source file locally in `data/raw/`; inspect the original headers and source notes. For generated sample data retain version/seed/configuration. Record file size and SHA-256 where practical.
+3. Record the fixed scope/subset, data grain, field mapping and actual rows retained. Save derived or cleaned records to `data/processed/`; use relative/configurable paths.
+4. Complete the [source manifest](metadata/SOURCE_MANIFEST.md) and data dictionary. If the official download changes or necessary fields are unavailable, stop and report it before using an alternative; use only documented fallback options in the brief.
+
+## Key fields and grain
+Date/time; temperature, light, sound, CO2 and other sensor measurements as documented; Room_Occupancy_Count or actual target name. Exclude any field derived from occupancy labels or unavailable at inference.
+
+## Licence and attribution
+CC BY 4.0: use UCI dataset citation/DOI from card, credit creators and state adaptations. No camera footage/personal identification.
+
+For CC BY 4.0 information see https://creativecommons.org/licenses/by/4.0/. For OGL see https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Record any asset-specific exception and keep upstream notices if redistribution is permitted. Source-link access is used by default: this specification does not mirror raw data, and does not give permission to redistribute files beyond their upstream licences. No personal/confidential data may be added; no re-identification. Keep business context clearly labelled as fictional.
+
+## Data handling
+Do not commit bulk source data, model weights, secrets or personal information. Record acquisition and transformation commands. Preserve source codes and note missingness, revisions, measurement definition, sampling and limitations. A small derived aggregate may be included if licence and privacy checks permit it.
