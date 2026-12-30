@@ -1,4 +1,4 @@
-# Project Brief — MTL-SOLO-DS-009
+# Project Brief — MTL-SOLO-DS-059
 
 ## 1. Business context
 Facilities staff need a privacy-conscious estimate of room occupancy using sensors already installed in meeting space. Camera monitoring is not acceptable. A small experiment should quantify whether available measurements support occupancy estimation.
